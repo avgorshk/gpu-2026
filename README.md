@@ -972,6 +972,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE4|remizov_kirill|0.2508|6|
 |3823B1PE4|nazyrov_anvar|0.2510|19|
 |3823B1FI3|lifanov_kirill|0.2513|1|
+|3823B1PE3|Kamalagin_artem|0.2515|19|
 |3823B1PE3|paramonov_leonid|0.2523|9|
 |3823B1PE4|vdovin_artem|0.2523|17|
 |3823B1PE3|pankov_andrey|0.2548|15|
@@ -1287,26 +1288,26 @@ Passed: 18
 ## 3823B1PE3
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
-|3823B1PE3|Kamalagin_artem|5/8|181|
-|3823B1PE3|afanasyev_alexandr|**8/8**|**335**|
+|3823B1PE3|Kamalagin_artem|6/8|217|
+|3823B1PE3|afanasyev_alexandr|**8/8**|**334**|
 |3823B1PE3|balchunayte_zlata|**8/8**|**347**|
-|3823B1PE3|batkov_filipp|**8/8**|**389**|
+|3823B1PE3|batkov_filipp|**8/8**|**388**|
 |3823B1PE3|bortsova_angelina|**8/8**|**450**|
 |3823B1PE3|borunov_vladislav|7/8|359|
 |3823B1PE3|dergachev_arseniy|**8/8**|**475**|
-|3823B1PE3|dorogin_vadim|**8/8**|**285**|
+|3823B1PE3|dorogin_vadim|**8/8**|**284**|
 |3823B1PE3|ermakov_alexei|**8/8**|**454**|
 |3823B1PE3|kopylov_danila|2/8|87|
 |3823B1PE3|korolev_kuzma|**8/8**|**378**|
 |3823B1PE3|marin_lev|**8/8**|**452**|
-|3823B1PE3|pankov_andrey|**8/8**|**302**|
-|3823B1PE3|paramonov_leonid|**8/8**|**320**|
-|3823B1PE3|peterson_roman|**8/8**|**282**|
+|3823B1PE3|pankov_andrey|**8/8**|**301**|
+|3823B1PE3|paramonov_leonid|**8/8**|**319**|
+|3823B1PE3|peterson_roman|**8/8**|**281**|
 |3823B1PE3|rastvorov_kirill|**8/8**|**458**|
-|3823B1PE3|samoylenko_ilya|**8/8**|**316**|
+|3823B1PE3|samoylenko_ilya|**8/8**|**315**|
 |3823B1PE3|shemetov_daniil|**8/8**|**374**|
 |3823B1PE3|shkenev_ilya|**8/8**|**359**|
-|3823B1PE3|smetanin_dmitriy|**8/8**|**327**|
+|3823B1PE3|smetanin_dmitriy|**8/8**|**326**|
 
 Passed: 17
 
