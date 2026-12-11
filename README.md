@@ -854,9 +854,9 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|bortsova_angelina|0.0356|3|
 |3823B1PE4|dilshodov_adkham|0.0358|1|
 |3823B1FI2|rozenberg_alexey|0.0358|1|
-|3823B1PE3|buzulukski_danila|0.0359|21|
 |3823B1PE1|redkina_alina|0.0359|1|
 |3823B1PE1|melnik_ivan|0.0359|15|
+|3823B1PE3|buzulukski_danila|0.0359|21|
 |3823B1PE2|vasiliev_mikhail|0.0359|4|
 |3823B1PE1|nalitov_denis|0.0360|16|
 |3823B1PE3|rastvorov_kirill|0.0360|5|
@@ -957,6 +957,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|borunov_vladislav|0.2365|13|
 |3823B1PE2|sinev_artem|0.2370|5|
 |3823B1PE2|alekseev_artemi|0.2376|16|
+|3823B1PE3|buzulukski_danila|0.2383|21|
 |3823B1PE3|bortsova_angelina|0.2396|2|
 |3823B1PE4|safronov_maksim|0.2399|15|
 |3823B1FI2|ashihmin_daniil|0.2413|2|
@@ -1304,27 +1305,27 @@ Passed: 18
 ## 3823B1PE3
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
-|3823B1PE3|Kamalagin_artem|**8/8**|**271**|
-|3823B1PE3|afanasyev_alexandr|**8/8**|**321**|
-|3823B1PE3|balchunayte_zlata|**8/8**|**336**|
-|3823B1PE3|batkov_filipp|**8/8**|**378**|
-|3823B1PE3|bortsova_angelina|**8/8**|**441**|
+|3823B1PE3|Kamalagin_artem|**8/8**|**270**|
+|3823B1PE3|afanasyev_alexandr|**8/8**|**320**|
+|3823B1PE3|balchunayte_zlata|**8/8**|**335**|
+|3823B1PE3|batkov_filipp|**8/8**|**377**|
+|3823B1PE3|bortsova_angelina|**8/8**|**440**|
 |3823B1PE3|borunov_vladislav|7/8|353|
-|3823B1PE3|buzulukski_danila|5/8|190|
-|3823B1PE3|dergachev_arseniy|**8/8**|**467**|
-|3823B1PE3|dorogin_vadim|**8/8**|**273**|
+|3823B1PE3|buzulukski_danila|6/8|230|
+|3823B1PE3|dergachev_arseniy|**8/8**|**466**|
+|3823B1PE3|dorogin_vadim|**8/8**|**272**|
 |3823B1PE3|ermakov_alexei|**8/8**|**451**|
 |3823B1PE3|kopylov_danila|**8/8**|**349**|
-|3823B1PE3|korolev_kuzma|**8/8**|**367**|
-|3823B1PE3|marin_lev|**8/8**|**445**|
-|3823B1PE3|pankov_andrey|**8/8**|**289**|
-|3823B1PE3|paramonov_leonid|**8/8**|**307**|
-|3823B1PE3|peterson_roman|**8/8**|**269**|
+|3823B1PE3|korolev_kuzma|**8/8**|**366**|
+|3823B1PE3|marin_lev|**8/8**|**444**|
+|3823B1PE3|pankov_andrey|**8/8**|**288**|
+|3823B1PE3|paramonov_leonid|**8/8**|**306**|
+|3823B1PE3|peterson_roman|**8/8**|**268**|
 |3823B1PE3|rastvorov_kirill|**8/8**|**453**|
-|3823B1PE3|samoylenko_ilya|**8/8**|**303**|
-|3823B1PE3|shemetov_daniil|**8/8**|**368**|
-|3823B1PE3|shkenev_ilya|**8/8**|**349**|
-|3823B1PE3|smetanin_dmitriy|**8/8**|**314**|
+|3823B1PE3|samoylenko_ilya|**8/8**|**302**|
+|3823B1PE3|shemetov_daniil|**8/8**|**367**|
+|3823B1PE3|shkenev_ilya|**8/8**|**348**|
+|3823B1PE3|smetanin_dmitriy|**8/8**|**313**|
 
 Passed: 19
 
