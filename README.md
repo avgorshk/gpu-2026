@@ -854,6 +854,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|bortsova_angelina|0.0356|3|
 |3823B1PE4|dilshodov_adkham|0.0358|1|
 |3823B1FI2|rozenberg_alexey|0.0358|1|
+|3823B1PE3|buzulukski_danila|0.0359|21|
 |3823B1PE1|redkina_alina|0.0359|1|
 |3823B1PE1|melnik_ivan|0.0359|15|
 |3823B1PE2|vasiliev_mikhail|0.0359|4|
@@ -1303,27 +1304,27 @@ Passed: 18
 ## 3823B1PE3
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
-|3823B1PE3|Kamalagin_artem|**8/8**|**272**|
-|3823B1PE3|afanasyev_alexandr|**8/8**|**322**|
-|3823B1PE3|balchunayte_zlata|**8/8**|**337**|
-|3823B1PE3|batkov_filipp|**8/8**|**379**|
+|3823B1PE3|Kamalagin_artem|**8/8**|**271**|
+|3823B1PE3|afanasyev_alexandr|**8/8**|**321**|
+|3823B1PE3|balchunayte_zlata|**8/8**|**336**|
+|3823B1PE3|batkov_filipp|**8/8**|**378**|
 |3823B1PE3|bortsova_angelina|**8/8**|**441**|
-|3823B1PE3|borunov_vladislav|7/8|354|
-|3823B1PE3|buzulukski_danila|4/8|152|
-|3823B1PE3|dergachev_arseniy|**8/8**|**468**|
-|3823B1PE3|dorogin_vadim|**8/8**|**274**|
+|3823B1PE3|borunov_vladislav|7/8|353|
+|3823B1PE3|buzulukski_danila|5/8|190|
+|3823B1PE3|dergachev_arseniy|**8/8**|**467**|
+|3823B1PE3|dorogin_vadim|**8/8**|**273**|
 |3823B1PE3|ermakov_alexei|**8/8**|**451**|
 |3823B1PE3|kopylov_danila|**8/8**|**349**|
-|3823B1PE3|korolev_kuzma|**8/8**|**368**|
+|3823B1PE3|korolev_kuzma|**8/8**|**367**|
 |3823B1PE3|marin_lev|**8/8**|**445**|
-|3823B1PE3|pankov_andrey|**8/8**|**290**|
-|3823B1PE3|paramonov_leonid|**8/8**|**308**|
-|3823B1PE3|peterson_roman|**8/8**|**270**|
-|3823B1PE3|rastvorov_kirill|**8/8**|**454**|
-|3823B1PE3|samoylenko_ilya|**8/8**|**304**|
+|3823B1PE3|pankov_andrey|**8/8**|**289**|
+|3823B1PE3|paramonov_leonid|**8/8**|**307**|
+|3823B1PE3|peterson_roman|**8/8**|**269**|
+|3823B1PE3|rastvorov_kirill|**8/8**|**453**|
+|3823B1PE3|samoylenko_ilya|**8/8**|**303**|
 |3823B1PE3|shemetov_daniil|**8/8**|**368**|
 |3823B1PE3|shkenev_ilya|**8/8**|**349**|
-|3823B1PE3|smetanin_dmitriy|**8/8**|**315**|
+|3823B1PE3|smetanin_dmitriy|**8/8**|**314**|
 
 Passed: 19
 
