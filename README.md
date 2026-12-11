@@ -640,6 +640,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1FI2|ashihmin_daniil|0.0420|5|
 |3823B1PE1|gaivoronskiy_maxim|0.0421|20|
 |3823B1PE2|ovchinnikov_matvey|0.0427|14|
+|3823B1PE3|kopylov_danila|0.0436|21|
 |3823B1FI2|volkov_aleksei|0.0440|4|
 |3823B1PE4|remizov_kirill|0.0444|4|
 |3823B1FI1|krykov_egor|0.0453|3|
@@ -731,6 +732,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |-----|----|------|----|
 |3823B1FI1|dorofeev_ivan|0.0259|2|
 |3823B1PE2|ovchinnikov_matvey|0.0266|14|
+|3823B1PE3|kopylov_danila|0.0338|21|
 |3823B1PE3|rastvorov_kirill|0.0365|6|
 |3823B1PE3|ermakov_alexei|0.0373|5|
 |3823B1PE4|artyushkina_yulia|0.0374|23|
@@ -832,6 +834,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE1|sabirov_saveliy|0.0261|17|
 |3823B1PE3|ermakov_alexei|0.0269|4|
 |3823B1PE2|ovchinnikov_matvey|0.0270|13|
+|3823B1PE3|kopylov_danila|0.0329|20|
 |3823B1PE4|karpich_ivan|0.0339|9|
 |3823B1FI1|zenin_anton|0.0340|1|
 |3823B1FI2|volkov_aleksei|0.0343|6|
@@ -935,6 +938,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|rastvorov_kirill|0.2011|5|
 |3823B1PE2|yakimov_ilya|0.2037|18|
 |3823B1FI2|volkov_aleksei|0.2056|6|
+|3823B1PE3|kopylov_danila|0.2072|20|
 |3823B1FI1|zenin_anton|0.2073|2|
 |3823B1PE1|gaivoronskiy_maxim|0.2086|19|
 |3823B1PE2|zyuzin_nikita|0.2090|7|
@@ -1027,6 +1031,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |**FAST**|**FAST**|**0.0930**|**-**|
 |3823B1PE2|kolotukhin_alexander|0.1000|10|
 |3823B1PE3|borunov_vladislav|0.1050|17|
+|3823B1PE3|kopylov_danila|0.1060|20|
 |3823B1FI2|ashihmin_daniil|0.1330|2|
 |3823B1PE2|vasiliev_mikhail|0.1370|5|
 |3823B1PE4|peryashkin_vasily|0.1370|3|
@@ -1124,6 +1129,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE2|akhmetov_daniil|0.1986|7|
 |3823B1PE3|ermakov_alexei|0.2011|4|
 |3823B1PE2|zyuzin_nikita|0.2012|6|
+|3823B1PE3|kopylov_danila|0.2029|19|
 |**FAST**|**FAST**|**0.2036**|**-**|
 |3823B1PE4|muhammadkhon_isram|0.2042|10|
 |3823B1FI1|krykov_egor|0.2045|3|
@@ -1296,29 +1302,29 @@ Passed: 18
 ## 3823B1PE3
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
-|3823B1PE3|Kamalagin_artem|**8/8**|**278**|
-|3823B1PE3|afanasyev_alexandr|**8/8**|**328**|
-|3823B1PE3|balchunayte_zlata|**8/8**|**343**|
-|3823B1PE3|batkov_filipp|**8/8**|**385**|
-|3823B1PE3|bortsova_angelina|**8/8**|**447**|
-|3823B1PE3|borunov_vladislav|7/8|358|
-|3823B1PE3|buzulukski_danila|4/8|154|
-|3823B1PE3|dergachev_arseniy|**8/8**|**474**|
-|3823B1PE3|dorogin_vadim|**8/8**|**280**|
-|3823B1PE3|ermakov_alexei|**8/8**|**453**|
-|3823B1PE3|kopylov_danila|2/8|87|
-|3823B1PE3|korolev_kuzma|**8/8**|**374**|
-|3823B1PE3|marin_lev|**8/8**|**451**|
-|3823B1PE3|pankov_andrey|**8/8**|**296**|
-|3823B1PE3|paramonov_leonid|**8/8**|**314**|
-|3823B1PE3|peterson_roman|**8/8**|**276**|
-|3823B1PE3|rastvorov_kirill|**8/8**|**458**|
-|3823B1PE3|samoylenko_ilya|**8/8**|**310**|
-|3823B1PE3|shemetov_daniil|**8/8**|**374**|
-|3823B1PE3|shkenev_ilya|**8/8**|**355**|
-|3823B1PE3|smetanin_dmitriy|**8/8**|**321**|
+|3823B1PE3|Kamalagin_artem|**8/8**|**272**|
+|3823B1PE3|afanasyev_alexandr|**8/8**|**322**|
+|3823B1PE3|balchunayte_zlata|**8/8**|**337**|
+|3823B1PE3|batkov_filipp|**8/8**|**379**|
+|3823B1PE3|bortsova_angelina|**8/8**|**441**|
+|3823B1PE3|borunov_vladislav|7/8|354|
+|3823B1PE3|buzulukski_danila|4/8|152|
+|3823B1PE3|dergachev_arseniy|**8/8**|**468**|
+|3823B1PE3|dorogin_vadim|**8/8**|**274**|
+|3823B1PE3|ermakov_alexei|**8/8**|**451**|
+|3823B1PE3|kopylov_danila|**8/8**|**349**|
+|3823B1PE3|korolev_kuzma|**8/8**|**368**|
+|3823B1PE3|marin_lev|**8/8**|**445**|
+|3823B1PE3|pankov_andrey|**8/8**|**290**|
+|3823B1PE3|paramonov_leonid|**8/8**|**308**|
+|3823B1PE3|peterson_roman|**8/8**|**270**|
+|3823B1PE3|rastvorov_kirill|**8/8**|**454**|
+|3823B1PE3|samoylenko_ilya|**8/8**|**304**|
+|3823B1PE3|shemetov_daniil|**8/8**|**368**|
+|3823B1PE3|shkenev_ilya|**8/8**|**349**|
+|3823B1PE3|smetanin_dmitriy|**8/8**|**315**|
 
-Passed: 18
+Passed: 19
 
 ## 3823B1PE4
 |Group|Name|Passed|Score|
@@ -1349,7 +1355,7 @@ Passed: 18
 
 Passed: 20
 
-**Total Passed: 85**
+**Total Passed: 86**
 
 ---
 *Maximum Score: 512 (64 per task)*
