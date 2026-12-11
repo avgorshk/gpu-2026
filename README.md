@@ -724,6 +724,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|paramonov_leonid|0.2709|12|
 |3823B1PE4|sinev_timur|0.2852|14|
 |**REF**|**REF**|**0.5864**|**-**|
+|3823B1FI1|shelenkova_mariya|BUILD FAILED|-|
 
 ## 4_block_gemm_cuda (4096 elements)
 |Group|Name|Result|Rank|
