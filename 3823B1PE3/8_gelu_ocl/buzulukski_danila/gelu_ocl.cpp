@@ -14,7 +14,7 @@ __kernel void gelu_vec4(__global float4* data, const ulong vec_count) {
     if (idx < vec_count) {
         const float4 x = data[idx];
         const float4 arg = -1.5957691216f * x * (1.0f + 0.044715f * x * x);
-        data[idx] = x / (1.0f + native_exp(arg));
+        data[idx] = x / (1.0f + exp(arg));
     }
 }
 
@@ -23,7 +23,7 @@ __kernel void gelu_tail(__global float* data, const ulong start, const ulong tot
     if (idx < total) {
         const float x = data[idx];
         const float arg = -1.5957691216f * x * (1.0f + 0.044715f * x * x);
-        data[idx] = x / (1.0f + native_exp(arg));
+        data[idx] = x / (1.0f + exp(arg));
     }
 }
 )CLC";
@@ -58,13 +58,18 @@ public:
         cl_platform_id selected_platform = platforms[platform_idx];
 
         cl_uint num_devices = 0;
-        if (clGetDeviceIDs(selected_platform, CL_DEVICE_TYPE_GPU, 0, nullptr, &num_devices) != CL_SUCCESS ||
+        cl_device_type device_type = CL_DEVICE_TYPE_GPU;
+        if (clGetDeviceIDs(selected_platform, device_type, 0, nullptr, &num_devices) != CL_SUCCESS ||
             num_devices == 0) {
-            return false;
+            device_type = CL_DEVICE_TYPE_ALL;
+            if (clGetDeviceIDs(selected_platform, device_type, 0, nullptr, &num_devices) != CL_SUCCESS ||
+                num_devices == 0) {
+                return false;
+            }
         }
 
         std::vector<cl_device_id> devices(num_devices);
-        clGetDeviceIDs(selected_platform, CL_DEVICE_TYPE_GPU, num_devices, devices.data(), nullptr);
+        clGetDeviceIDs(selected_platform, device_type, num_devices, devices.data(), nullptr);
         cl_device_id device = devices[0];
 
         cl_int err = CL_SUCCESS;
@@ -85,7 +90,7 @@ public:
             return false;
         }
 
-        if (clBuildProgram(program, 1, &device, "-cl-fast-relaxed-math", nullptr, nullptr) != CL_SUCCESS) {
+        if (clBuildProgram(program, 1, &device, nullptr, nullptr, nullptr) != CL_SUCCESS) {
             Release();
             return false;
         }
