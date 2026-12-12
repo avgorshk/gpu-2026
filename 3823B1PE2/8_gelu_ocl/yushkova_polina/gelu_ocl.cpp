@@ -18,12 +18,21 @@ __kernel void gelu_kernel(__global const float* input,
                           __global float* output,
                           const ulong size)
 {
-    const ulong index = get_global_id(0);
-    if (index < size) {
-        const float x = input[index];
+    const ulong index = get_global_id(0) * 4;
+    if (index + 3 < size) {
+        const float4 value = vload4(0, input + index);
+        const float4 argument =
+            value * (1.5957691216057308f +
+                     0.0713548162726009f * value * value);
+        vstore4(value / (1.0f + exp(-argument)), 0, output + index);
+        return;
+    }
+    for (ulong tail = index; tail < size; ++tail) {
+        const float value = input[tail];
         const float argument =
-            x * (1.5957691216057308f + 0.0713548162726009f * x * x);
-        output[index] = x / (1.0f + exp(-argument));
+            value * (1.5957691216057308f +
+                     0.0713548162726009f * value * value);
+        output[tail] = value / (1.0f + exp(-argument));
     }
 }
 )CLC";
@@ -99,7 +108,8 @@ public:
 
         constexpr std::size_t localSize = 256;
         const std::size_t globalSize =
-            ((input.size() + localSize - 1) / localSize) * localSize;
+            (((input.size() + 3) / 4 + localSize - 1) / localSize) *
+            localSize;
         CheckOpenCL(clEnqueueNDRangeKernel(queue_, kernel_, 1, nullptr,
                                            &globalSize, &localSize, 0, nullptr,
                                            nullptr),
