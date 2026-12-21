@@ -1382,6 +1382,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1FI3|chacshin_vladimir|0.2571|2|
 |3823B1PE1|shilin_nikita|0.2573|9|
 |3823B1PE2|romanov_rodion|0.2599|10|
+|3823B1PE3|verbitski_vladislav|0.2626|28|
 |3823B1FI2|rozenberg_alexey|0.2637|1|
 |3823B1PE2|vlasova_arina|0.2693|21|
 |3823B1PE4|terekhov_dmitriy|0.2737|4|
@@ -1406,7 +1407,6 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE2|shakirova_esenia|0.4606|17|
 |3823B1FI2|chyokotov_alexey|0.4624|4|
 |3823B1PE4|artyushkina_yulia|0.4662|21|
-|3823B1PE3|verbitski_vladislav|TEST FAILED|-|
 
 # Tasks Done
 ## 3823B1FI1
@@ -1507,7 +1507,7 @@ Passed: 23
 |-----|----|------|-----|
 |3823B1PE3|;uchninkov_evgeniy|2/8|54|
 |3823B1PE3|Kamalagin_artem|**8/8**|**227**|
-|3823B1PE3|afanasyev_alexandr|**8/8**|**266**|
+|3823B1PE3|afanasyev_alexandr|**8/8**|**265**|
 |3823B1PE3|balchunayte_zlata|**8/8**|**293**|
 |3823B1PE3|batkov_filipp|**8/8**|**333**|
 |3823B1PE3|bortsova_angelina|**8/8**|**410**|
@@ -1523,20 +1523,20 @@ Passed: 23
 |3823B1PE3|luchnikov_evgenii|**8/8**|**202**|
 |3823B1PE3|luchnikov_evgeniy|1/8|12|
 |3823B1PE3|marin_lev|**8/8**|**420**|
-|3823B1PE3|nazarova_kseniya|**8/8**|**162**|
-|3823B1PE3|pankov_andrey|**8/8**|**240**|
-|3823B1PE3|paramonov_leonid|**8/8**|**252**|
-|3823B1PE3|peterson_roman|**8/8**|**216**|
+|3823B1PE3|nazarova_kseniya|**8/8**|**161**|
+|3823B1PE3|pankov_andrey|**8/8**|**239**|
+|3823B1PE3|paramonov_leonid|**8/8**|**251**|
+|3823B1PE3|peterson_roman|**8/8**|**215**|
 |3823B1PE3|rastvorov_kirill|**8/8**|**438**|
 |3823B1PE3|salykina_alena|**8/8**|**338**|
 |3823B1PE3|samoylenko_ilya|**8/8**|**256**|
 |3823B1PE3|shemetov_daniil|**8/8**|**348**|
 |3823B1PE3|shkenev_ilya|**8/8**|**317**|
-|3823B1PE3|smetanin_dmitriy|**8/8**|**263**|
+|3823B1PE3|smetanin_dmitriy|**8/8**|**262**|
 |3823B1PE3|tochilin_evgeniy|**8/8**|**238**|
-|3823B1PE3|verbitski_vladislav|7/8|201|
+|3823B1PE3|verbitski_vladislav|**8/8**|**217**|
 
-Passed: 27
+Passed: 28
 
 ## 3823B1PE4
 |Group|Name|Passed|Score|
@@ -1570,7 +1570,7 @@ Passed: 27
 
 Passed: 26
 
-**Total Passed: 116**
+**Total Passed: 117**
 
 ---
 *Maximum Score: 512 (64 per task)*
