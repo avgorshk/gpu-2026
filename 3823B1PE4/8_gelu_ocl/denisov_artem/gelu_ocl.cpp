@@ -12,34 +12,37 @@
 
 namespace {
 
-// GELU(x) = x / (1 + exp(-2 * sqrt(2/pi) * (x + 0.044715 x^3)))
+// GELU(x) = x * sigmoid(2 * sqrt(2/pi) * (x + 0.044715 x^3))
 const char* kGeluKernelSource = R"CLC(
 __kernel void gelu4(__global const float4* in, __global float4* out,
                     const uint n4) {
-    const float k0 = -2.0f * 0.7978845608028654f;
-    const float k1 = -2.0f * 0.7978845608028654f * 0.044715f;
+    const float a = 2.0f * 0.7978845608028654f;
+    const float b = a * 0.044715f;
     uint i = get_global_id(0);
     if (i < n4) {
         float4 x = in[i];
-        float4 t = x * (k0 + k1 * x * x);
-        float4 exponent = fmin(t, (float4)(80.0f));
-        float4 y = native_divide(x, 1.0f + native_exp(exponent));
-        out[i] = select(y, (float4)(0.0f), t > (float4)(80.0f));
+        float4 u = x * (a + b * x * x);
+        float4 e = exp(-fabs(u));
+        float4 numerator = select(e, (float4)(1.0f), u >= (float4)(0.0f));
+        float4 y = x * numerator / (1.0f + e);
+        out[i] = select(y, (float4)(0.0f), u < (float4)(-80.0f));
     }
 }
 
 __kernel void gelu1(__global const float* in, __global float* out,
                     const uint start, const uint n) {
-    const float k0 = -2.0f * 0.7978845608028654f;
-    const float k1 = -2.0f * 0.7978845608028654f * 0.044715f;
+    const float a = 2.0f * 0.7978845608028654f;
+    const float b = a * 0.044715f;
     uint i = start + get_global_id(0);
     if (i < n) {
         float x = in[i];
-        float t = x * (k0 + k1 * x * x);
-        if (t > 80.0f) {
+        float u = x * (a + b * x * x);
+        if (u < -80.0f) {
             out[i] = 0.0f;
         } else {
-            out[i] = native_divide(x, 1.0f + native_exp(t));
+            float e = exp(-fabs(u));
+            float numerator = u >= 0.0f ? 1.0f : e;
+            out[i] = x * numerator / (1.0f + e);
         }
     }
 }
@@ -106,9 +109,7 @@ struct OclState {
         program = clCreateProgramWithSource(context, 1, &kGeluKernelSource,
                                             nullptr, &err);
         Check(err, "clCreateProgramWithSource");
-        err = clBuildProgram(program, 1, &device,
-                             "-cl-fast-relaxed-math -cl-mad-enable", nullptr,
-                             nullptr);
+        err = clBuildProgram(program, 1, &device, nullptr, nullptr, nullptr);
         if (err != CL_SUCCESS) {
             size_t log_size = 0;
             clGetProgramBuildInfo(program, device, CL_PROGRAM_BUILD_LOG, 0,
